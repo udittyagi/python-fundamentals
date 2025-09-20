@@ -38,3 +38,9 @@ print(bool(str)) # False
 # [] --> Empty List 
 # {} --> Empty Dictionary
 # () --> Empty Tuple
+
+x = 0
+if x:
+    print('Truthy')
+else:
+    print("Falsy")
