@@ -31,7 +31,7 @@ companies = [('Google', 2019, 134.81),
 companies.sort(key=lambda company: company[2])
 print(companies)
 
-# sorted does not change the list, it returns new list
+# sorted() does not change the list, it returns new list
 guests = ['James', 'Mary', 'John', 'Patricia', 'Robert', 'Jennifer']
 sorted_guests = sorted(guests)
 reverse_sorted_guests = sorted(guests, reverse=True)

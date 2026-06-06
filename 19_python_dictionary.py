@@ -1,5 +1,5 @@
 # dictionary is a {key: value} pair
-# value can be any valid pythin type
+# value can be any valid python type
 # key can only be some immutable value such as string, number, tuple etc
 empty_dict = {}
 

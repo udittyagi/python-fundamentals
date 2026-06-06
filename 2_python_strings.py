@@ -16,6 +16,7 @@ def main():
     multiline_str = '''I am
     a multiline
     string'''
+    
     print(multiline_str)
 
 def printStringElement():
@@ -33,6 +34,7 @@ def slicingString():
     print(my_string)
     sliced_string = my_string[0:2]
     print(sliced_string)
+    print(my_string)
 
 def immutableString():
     my_string = 'Python'

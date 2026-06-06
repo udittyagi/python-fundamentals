@@ -39,7 +39,7 @@ print(bool(str)) # False
 # {} --> Empty Dictionary
 # () --> Empty Tuple
 
-x = 0
+x = {}
 if x:
     print('Truthy')
 else:

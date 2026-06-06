@@ -18,6 +18,7 @@ print(MY_PI_VALUE)
 from utils.chat_utils.chat import chat_utils
 chat_utils()
 
+# this will import only things defined in __all__ in utils __init__.py file
 from utils import *
 get_board()
 
